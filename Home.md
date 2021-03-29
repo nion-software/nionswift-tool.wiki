@@ -3,7 +3,7 @@ Welcome to the nionswift-tool wiki!
 
 # Building Manually on Linux
 
-Tested on Ubuntu 16.04. 2021-03-29. CM.
+Tested on Ubuntu 16.04 and Ubuntu 20.04. 2021-03-29. CM.
 
 ```
 # from scratch. run the sudo commands individually.
