@@ -10,6 +10,8 @@ Tested on Ubuntu 16.04. 2021-03-29. CM.
 sudo add-apt-repository ppa:deadsnakes/ppa -y
 sudo apt-get update
 sudo apt-get install git qt5-default python3.9 python3.9-dev python3.9-venv -y
+sudo apt-get install build-essential -y
+# build the Python environment
 /usr/bin/python3.9 -m venv venv-nionswift
 source ./venv-nionswift/bin/activate
 python -m pip install --upgrade pip
