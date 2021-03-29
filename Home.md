@@ -24,4 +24,6 @@ cd ..
 python setup.py bdist_wheel
 cd ..
 pip install nionswift nionswift-tool/dist/nionswift_tool-0.4.9-cp37.cp38.cp39-abi3-manylinux1_x86_64.whl
+# run the application
+nionswift
 ```
