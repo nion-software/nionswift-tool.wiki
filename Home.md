@@ -1,9 +1,8 @@
 Welcome to the nionswift-tool wiki!
 
-
 # Building Manually on Linux
 
-Tested on Ubuntu 16.04 and Ubuntu 20.04. 2021-03-29. CM.
+Tested on Ubuntu 16.04 and Ubuntu 20.04. 2022-03-26. CM.
 
 ```
 # from scratch. run the sudo commands individually.
@@ -15,7 +14,7 @@ sudo apt-get install build-essential -y
 /usr/bin/python3.9 -m venv venv-nionswift
 source ./venv-nionswift/bin/activate
 python -m pip install --upgrade pip
-pip install cmake numpy==1.19.4 wheel packaging
+pip install cmake numpy wheel packaging
 git clone https://github.com/nion-software/nionswift-tool.git
 cd nionswift-tool
 cd launcher
@@ -25,7 +24,7 @@ rm -rf linux; mkdir -p linux; mv build linux/x64
 cd ..
 python setup.py bdist_wheel
 cd ..
-pip install nionswift nionswift-tool/dist/nionswift_tool-0.4.9-cp37.cp38.cp39-abi3-manylinux1_x86_64.whl
+pip install nionswift nionswift-tool/dist/nionswift_tool-0.4.13-cp37.cp38.cp39-abi3-manylinux1_x86_64.whl
 # run the application
 nionswift
 ```
