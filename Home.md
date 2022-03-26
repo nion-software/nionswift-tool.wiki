@@ -1,5 +1,21 @@
 Welcome to the nionswift-tool wiki!
 
+# Installing on Linux
+
+Tested on Ubuntu 20.04. 2022-03-26. CM.
+
+```
+sudo add-apt-repository ppa:deadsnakes/ppa -y
+sudo apt-get update
+sudo apt-get install curl python3.9 python3.9-dev python3.9-venv libqt5widgets5 -y
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+python3.9 get-pip.py
+/usr/bin/python3.9 -m venv venv-nionswift
+source ./venv-nionswift/bin/activate
+python3.9 -m pip install nionswift nionswift-usim nionswift-tool
+nionswift
+```
+
 # Building Manually on Linux
 
 Tested on Ubuntu 16.04 and Ubuntu 20.04. 2022-03-26. CM.
