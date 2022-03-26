@@ -27,8 +27,8 @@ sudo apt-get update
 sudo apt-get install git qt5-default python3.9 python3.9-dev python3.9-venv -y
 sudo apt-get install build-essential -y
 # build the Python environment
-/usr/bin/python3.9 -m venv venv-nionswift
-source ./venv-nionswift/bin/activate
+/usr/bin/python3.9 -m venv venv-nionswift-build
+source ./venv-nionswift-build/bin/activate
 python -m pip install --upgrade pip
 pip install cmake numpy wheel packaging
 git clone https://github.com/nion-software/nionswift-tool.git
